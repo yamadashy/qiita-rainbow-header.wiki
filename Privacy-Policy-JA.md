@@ -2,14 +2,14 @@
 
 ---
 
-Slack Channels Grouping はいかなるデータも収集することはありません。
+Qiita Rainbow Header はいかなるデータも収集することはありません。
 
-今後、Slack Channels Grouping にユーザーの設定をご使用の端末内に保存する機能が追加される可能性がありますが、それらのデータがサーバーに送信されることはありません。
+今後、Qiita Rainbow Header にユーザーの設定をご使用の端末内に保存する機能が追加される可能性がありますが、それらのデータがサーバーに送信されることはありません。
 
-また、Slack Channels Grouping の管理アカウントを第三者への譲渡することはありません。
+また、Qiita Rainbow Header の管理アカウントを第三者への譲渡することはありません。
 
 プライバシーポリシーに関する質問やお問い合わせは、 koukun0120@gmail.com にご連絡ください。
 
-制定日　2019年12月29日
+制定日　2021年07月24日
 
 言語: [EN](Privacy-Policy) / JA
